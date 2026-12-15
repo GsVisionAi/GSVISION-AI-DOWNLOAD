@@ -15,6 +15,6 @@ Acesse a seção Releases para baixar o instalador.
 
 ## Site oficial
 
-https://gsvision-jarvis.hollowcliff2.chatgpt.site
+https://(https://jarvis-supreme.netlify.app/)
 
 © 2026 GSVISION.AI — Todos os direitos reservados.
